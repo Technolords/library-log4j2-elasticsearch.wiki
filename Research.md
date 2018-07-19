@@ -14,4 +14,4 @@ This page describes what research is done in order to implement the solution.
 
 Aspect | Remarks
 -------|--------
-Todo | Todo
+[of NoSQLAppender](Research-of-NoSQLAppender) | Research whether the NoSQLAppender class can be used
