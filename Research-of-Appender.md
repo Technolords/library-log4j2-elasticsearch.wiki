@@ -3,7 +3,7 @@ Back to [home](https://github.com/Technolords/library-log4j2-elasticsearch/wiki)
 # Research: of Appender
 
 #### Index
-- Introduction
+- [Introduction](Research-of-Appender#introduction)
 - Research
 
 ## Introduction
